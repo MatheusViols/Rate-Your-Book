@@ -9,9 +9,9 @@ Studying either the basic/intermediate concepts or the most famous tools for Jav
 For now, I don't have any big plans:
 <ul>
 <li>It's a CLI application;</li>
-<li>It needs to search for the books(Using an extern API);</li>
-<li>It needs to store book's information, your rating and review of the book in a database;</li>
-<li>It needs to let you see and delete your reviews;</li>
+<li>It have to search for the books(Using an extern API);</li>
+<li>It have to store book's information, your rating and review of the book in a database;</li>
+<li>It have to let you see and delete your reviews;</li>
 </ul>
 Simply a CRUD.
 </p>
@@ -31,3 +31,5 @@ As said above, one of the goals is a better knowledge of Java concepts and devel
 
 With this and some more concepts learned in the future, I plain to turn RYB into a Web Service.
 </p>
+
+![image](https://github.com/MatheusViols/Rate-Your-Book/blob/main/assets/dostoievski.jpg)
